@@ -1,49 +1,58 @@
-# LingoLift - Premium Vocabulary Builder
+# Мобільний додаток для вивчення англійської мови
 
-LingoLift is a React Native mobile application built with Expo, designed to help users master foreign languages through a personalized dictionary, interactive quizzes, and a multi-format book reader.
+Мобільний додаток, створений на базі React Native та Expo, який допомагає користувачу ефективно розширювати свій словниковий запас. Додаток автоматично адаптується під рівень знань та пропонує персоналізований досвід навчання.
 
-## 🚀 Key Features
+## Основні можливості
 
-- **Dashboard**: Track your progress with detailed statistics and a level-based learning system.
-- **Placement Test**: Initial assessment to determine your CEFR level (A1-C2) and recommend tailored word packs.
-- **Interactive Dictionary**: Manage your personal vocabulary, search, and categorize words by level and source.
-- **Advanced Reader Mode**: Read books in various formats and tap any word to instantly translate and add it to your learning list.
-  - Supported formats: `.pdf`, `.epub`, `.fb2`, `.txt`, `.html`, `.doc`.
-- **Vocabulary Quiz**: Test your knowledge with a 4-option translation mode that adaptive stats for each word.
-- **Premium Design**: Modern dark-themed interface with vibrant indigo and rose accents, smooth animations, and intuitive navigation.
+- **Тест на визначення рівня**: Вступний тест (A1–C2), який допомагає системі підібрати відповідний контент.
+- **Глибока статистика**: Аналіз прогресу за рівнями CEFR, відстеження "вивчених" слів та слів, що потребують уваги.
+- **Персональний словник**:
+  - Додавання власних слів.
+  - **Auto-translation**: Інтеграція з MyMemory API для миттєвого перекладу з англійської на українську.
+  - Сортування за алфавітом та часом додавання.
+- **Щоденна практика**: Інтерактивні квізи для закріплення вивченого матеріалу.
+- **Адаптивний дизайн**: Повна підтримка темної та світлої тем.
 
-## 🛠️ Installation & Setup
 
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
-   cd PIK_Zalik
-   ```
+## Технологічний стек
 
-2. **Install dependencies**:
-   ```bash
-   npm install
-   ```
+- **Framework**: React Native (Expo SDK 54)
+- **Language**: TypeScript
+- **Navigation**: Expo Router (File-based routing)
+- **State & Storage**: React Hooks + AsyncStorage
+- **Icons**: Lucide React Native
+- **API**: MyMemory API (для перекладу)
+- **Styling**: Vanilla CSS-in-JS з динамічними темами
 
-3. **Start the development server**:
-   ```bash
-   npx expo start
-   ```
 
-4. **Run on your device**:
-   - Install the **Expo Go** app on your iOS or Android device.
-   - Scan the QR code displayed in your terminal.
+## Інструкція із запуску
 
-## 📁 Project Structure
+### 1. Попередні вимоги
+Переконайтеся, що у вас встановлено:
+- [Node.js](https://nodejs.org/) (рекомендовано LTS версію)
+- [npm](https://www.npmjs.com/) або [yarn](https://yarnpkg.com/)
+- Мобільний додаток **Expo Go** на вашому смартфоні (для тестування)
 
-- `app/`: Routing and screen components (Expo Router).
-- `components/`: UI components and theme wrappers.
-- `constants/`: Theme colors, initial word packs, and configuration.
-- `hooks/`: Custom state management (Words store, Placement test).
-- `utils/`: Core logic for file parsing and text extraction.
+### 2. Встановлення залежностей
+Перейдіть у директорію проєкту та виконайте команду:
+```bash
+npm install
+```
 
-## 🎓 Academic Context
+### 3. Запуск проєкту
+Запустіть сервер розробки Expo:
+```bash
+npx expo start
+```
 
-This project was developed as part of the "Mobile Application Development" course.
-- **Author**: Student
-- **Topic**: React Native Word Learning Application
+### 4. Перегляд додатка
+- **iOS/Android**: Відскануйте QR-код через додаток Expo Go.
+- **Web**: Натисніть `w` у терміналі, щоб відкрити версію для браузера (може знадобитися встановлення додаткових пакетів).
+
+## Структура проєкту
+
+- `/app` — основні екрани додатка (Tabs, Quiz, Layout).
+- `/components` — багаторазові UI-компоненти та тематизація.
+- `/hooks` — бізнес-логіка (керування словами, логіка тестування).
+- `/constants` — константи кольорів та початкові набори слів.
+
